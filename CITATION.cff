@@ -14,6 +14,7 @@ authors:
     affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg"
     orcid: "https://orcid.org/0009-0009-4524-2621"
 version: "1.0.0"
+doi: 10.5281/zenodo.23163520
 license: MIT
 repository-code: "https://github.com/LukasLaubert/LMPvisualizer"
 url: "https://github.com/LukasLaubert/LMPvisualizer"

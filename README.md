@@ -1,5 +1,9 @@
 # LMPvisualizer
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23163520-blue.svg)](https://doi.org/10.5281/zenodo.23163520)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A desktop application for interactively exploring LAMMPS molecular dynamics output: thermo logs, trajectory dumps, and domain-based displacement/strain analysis.
 
 | Mode | Features |
